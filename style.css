@@ -1,0 +1,17 @@
+body { font-family: '微軟正黑體', sans-serif; background-color: #f0f8ff; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; text-align: center; }
+.container { background-color: white; padding: 50px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); width: 80%; max-width: 800px; }
+h1 { font-size: 3rem; color: #333; }
+#settings-btn { position: fixed; top: 20px; right: 20px; font-size: 2.5rem; cursor: pointer; opacity: 0.3; transition: 0.3s; z-index: 10; }
+#settings-btn:hover { opacity: 1; transform: rotate(90deg); }
+#settings-modal { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background-color: rgba(0,0,0,0.6); display: flex; justify-content: center; align-items: center; z-index: 100; }
+.modal-content { background-color: white; padding: 30px; border-radius: 15px; width: 90%; max-width: 500px; }
+.input-group { text-align: left; margin-bottom: 15px; }
+label { font-weight: bold; display: block; margin-bottom: 5px; }
+textarea { width: 100%; font-size: 1rem; padding: 8px; border-radius: 8px; border: 1px solid #ccc; box-sizing: border-box; }
+button { font-size: 1.5rem; padding: 12px 25px; border: none; border-radius: 12px; cursor: pointer; font-weight: bold; margin: 5px; }
+#draw-btn { background-color: #ffcc00; color: #d32f2f; font-size: 2.5rem; }
+.save-btn { background-color: #4CAF50; color: white; }
+.cancel-btn { background-color: #f44336; color: white; }
+.hidden { display: none !important; }
+#student-display { font-size: 3.5rem; color: #0056b3; margin: 20px 0; font-weight: bold; }
+#group-name { font-size: 5rem; color: #d32f2f; font-weight: bold; }

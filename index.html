@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>寶可夢點數平衡分組系統</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="settings-btn" onclick="toggleSettings()" title="教師設定">⚙️</div>
+
+    <div id="settings-modal" class="hidden">
+        <div class="modal-content">
+            <h2>🧑‍🏫 教師後台設定</h2>
+            
+            <div class="input-group">
+                <label>📋 學生名單與點數 (格式：姓名,點數)：</label>
+                <p style="font-size: 0.8rem; color: #666;">例如：王小明,85 (每行一位)</p>
+                <textarea id="student-input" rows="10">學生1,90
+學生2,85
+學生3,80
+學生4,75
+學生5,70
+學生6,65
+學生7,60
+學生8,55
+學生9,50
+學生10,45</textarea>
+            </div>
+
+            <div class="input-group">
+                <label>🚫 排斥名單 (姓名1,姓名2)：</label>
+                <textarea id="avoid-input" rows="2"></textarea>
+            </div>
+
+            <button onclick="saveAndRestart()" class="save-btn">儲存並平均分組</button>
+            <button onclick="toggleSettings()" class="cancel-btn">取消</button>
+        </div>
+    </div>
+
+    <div class="container" id="draw-panel">
+        <h1>寶可夢分組抽籤</h1>
+        <div id="student-display">準備開始</div>
+        <button id="draw-btn" onclick="drawNext()">點擊開始抽籤</button>
+        <div id="result" class="hidden">
+            <h2>你的組別是：</h2>
+            <div id="group-name"></div>
+            <div id="group-total-info" style="font-size: 1rem; color: #888; margin-top: 10px;"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
